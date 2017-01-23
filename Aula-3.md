@@ -1,4 +1,4 @@
-# Aula 3 - 23/01/2017
+## Aula 3 - 23/01/2017
 
 - Arquivos estáticos
  - `STATIC_URL`
