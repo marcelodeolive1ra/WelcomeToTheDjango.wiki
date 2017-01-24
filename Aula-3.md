@@ -5,9 +5,10 @@
 - Mais sobre modelos
  - Foreign Keys, `OneToOneField` e queries (`get`, `filter`, `order_by`)
 - Autenticação de usuários
- - Formulários (com Bootstrap 4)
+ - Formulários
  - Requisições `POST` e `GET`
  - `csrf_token`
  - Decorator `@login_required`
  - Atributo `request.user`
+ - Logout de usuários
 - Herança de templates
