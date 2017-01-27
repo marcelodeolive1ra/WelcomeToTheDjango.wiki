@@ -1,7 +1,6 @@
 # Controle de Presença
 
 ## Aula 1
-
 - Felipe Quécole
 - Pedro
 - Renata
@@ -11,14 +10,15 @@
 - Renata
 
 ## Aula 3
+- Felipe Quécole
+- José Vitor
 - Júlia
 - Miguel
 - Pedro
 - Renata
-- Felipe Quécole
 
 ## Aula 4
+- Felipe Quécole
 - Miguel
 - Pedro
 - Renata
-- Felipe Quécole
